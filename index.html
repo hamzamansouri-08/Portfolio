@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamza Mansouri · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<div class="glow"></div>
+
+<nav>
+  <a href="#top" class="logo">HM</a>
+  <a href="#parcours">Parcours</a>
+  <a href="#stages">Stages</a>
+  <a href="#competences">Compétences</a>
+  <a href="#conclusion">Conclusion</a>
+</nav>
+
+<header id="top" class="hero">
+  <div class="hero-text">
+    <p class="kicker">Rapport d’expériences sociales et académiques</p>
+    <span class="rule"></span>
+    <h1><span class="w">Hamza</span> <span class="w d2">Mansouri</span></h1>
+    <p class="role">Je suis <strong id="typed"></strong><i class="caret"></i></p>
+    <p class="sub">Licence Technologie de l’Informatique, Multimédia et Développement Web, ISET de Sidi Bouzid. Année universitaire 2026 – 2027.</p>
+    <a class="btn" href="#stages">Voir mes attestations</a>
+  </div>
+  <div class="photo tilt"><img src="assets/hamza.jpg" alt="Portrait de Hamza Mansouri"></div>
+</header>
+
+<main>
+  <section id="parcours">
+    <h2 class="reveal">Parcours académique</h2>
+    <p class="lead reveal" style="--d:80ms">Un baccalauréat en Économie et Gestion en 2023, puis une spécialisation en informatique. Cliquez sur une étape pour la détailler.</p>
+    <ol class="timeline">
+      <li class="reveal on">
+        <button aria-expanded="true"><span class="yr">2023</span><span class="tt">Baccalauréat Économie et Gestion<small>Tunisie</small></span><span class="plus">−</span></button>
+        <p class="more">Un point de départ en gestion, avant de me tourner vers l’informatique.</p>
+      </li>
+      <li class="reveal" style="--d:90ms">
+        <button aria-expanded="false"><span class="yr">2023</span><span class="tt">Licence Technologie de l’Informatique – MDW<small>ISET de Sidi Bouzid</small></span><span class="plus">+</span></button>
+        <p class="more">Développement web frontend et backend, bases de données et création multimédia. Formation en cours.</p>
+      </li>
+      <li class="reveal" style="--d:180ms">
+        <button aria-expanded="false"><span class="yr">2025</span><span class="tt">Stage d’initiation – Tunisie Telecom<small>Direction Régionale de Sidi Bouzid</small></span><span class="plus">+</span></button>
+        <p class="more">Du 06/01/2025 au 01/02/2025. Découverte de l’environnement d’une grande entreprise et de ses services.</p>
+      </li>
+      <li class="reveal" style="--d:270ms">
+        <button aria-expanded="false"><span class="yr">2026</span><span class="tt">Stage de perfectionnement – Tac-Tic<small>Tunis</small></span><span class="plus">+</span></button>
+        <p class="more">Du 05/01/2026 au 30/01/2026. Participation aux activités de la société, adaptation et travail en équipe.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="stages">
+    <h2 class="reveal">Expériences en entreprise</h2>
+    <p class="lead reveal" style="--d:80ms">Chaque expérience est accompagnée de son attestation officielle. Le numéro de carte d’identité est masqué.</p>
+    <div class="cards">
+      <article class="card reveal tilt">
+        <p class="kicker">Stage d’initiation</p>
+        <h3>Tunisie Telecom</h3>
+        <dl><dt>Période</dt><dd>06/01/2025 – 01/02/2025</dd><dt>Nature</dt><dd>Stage de formation non rémunéré</dd><dt>Preuve</dt><dd>Attestation délivrée le 14/02/2025</dd></dl>
+        <p>Immersion à la Direction Régionale de Sidi Bouzid pour relier ma formation théorique à la réalité du monde du travail.</p>
+        <button class="thumb" data-img="assets/attestation-tunisie-telecom.jpg" aria-label="Agrandir l’attestation Tunisie Telecom"><img src="assets/attestation-tunisie-telecom.jpg" alt="Attestation de stage Tunisie Telecom"><span>Agrandir</span></button>
+      </article>
+      <article class="card reveal tilt" style="--d:120ms">
+        <p class="kicker">Stage de perfectionnement</p>
+        <h3>TAC-TIC</h3>
+        <dl><dt>Période</dt><dd>05/01/2026 – 30/01/2026</dd><dt>Nature</dt><dd>Stage obligatoire</dd><dt>Preuve</dt><dd>Attestation délivrée le 30/01/2026</dd></dl>
+        <p>Participation aux activités de la société, découverte de ses méthodes de travail et travail en équipe.</p>
+        <button class="thumb" data-img="assets/attestation-tac-tic.jpg" aria-label="Agrandir l’attestation TAC-TIC"><img src="assets/attestation-tac-tic.jpg" alt="Attestation de fin de stage TAC-TIC"><span>Agrandir</span></button>
+      </article>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2 class="reveal">Projets et compétences</h2>
+    <div class="projects">
+      <article class="reveal tilt"><h3>Application de gestion de stock</h3><p>React.js et UML : analyse des besoins, diagrammes de classes et de cas d’utilisation, interfaces et composants frontend.</p><div class="tags"><span>React.js</span><span>UML</span></div></article>
+      <article class="reveal tilt" style="--d:100ms"><h3>Projets de développement web</h3><p>Interfaces web interactives et composants réutilisables avec React.js, HTML, CSS et JavaScript.</p><div class="tags"><span>React.js</span><span>JavaScript</span></div></article>
+      <article class="reveal tilt" style="--d:200ms"><h3>Projets multimédias</h3><p>Création graphique avec Photoshop, découverte de Unity et initiation aux environnements 3D.</p><div class="tags"><span>Photoshop</span><span>Unity</span></div></article>
+    </div>
+    <div class="tabs reveal" id="tabs" role="tablist"></div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section id="conclusion">
+    <h2 class="reveal">Conclusion et réflexion personnelle</h2>
+    <p class="quote reveal" style="--d:80ms">Mes deux stages, à Tunisie Telecom puis chez Tac-Tic, m’ont fait découvrir le fonctionnement d’une entreprise, les méthodes de travail en milieu professionnel et l’importance de l’adaptation et du travail en équipe.</p>
+    <p class="lead reveal" style="--d:160ms">Je souhaite poursuivre dans le développement full stack et les technologies multimédias, continuer à apprendre au sein d’une équipe informatique et mettre en pratique mes compétences sur des projets concrets.</p>
+    <p class="sign reveal" style="--d:240ms">Hamza Mansouri</p>
+  </section>
+</main>
+
+<footer>Confidentiel · Usage académique et professionnel uniquement. Documents originaux disponibles sur demande.</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true"><img id="lbImg" alt="Attestation agrandie"><button class="x" aria-label="Fermer">×</button></div>
+<script src="script.js"></script>
+</body>
+</html>
